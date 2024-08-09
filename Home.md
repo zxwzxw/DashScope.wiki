@@ -13,7 +13,7 @@
 ## Introduction
 
 The Alibaba AI Subsystem is a powerful tool for integrating Alibaba's AI capabilities into your Unreal Engine project. This guide will walk you through the setup and usage of the subsystem, covering both C++ and Blueprint implementations.
-
+![](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/DashScope.png)
 ## Setup
 
 1. Include the necessary header in your project:
@@ -115,7 +115,7 @@ void YourClass::HandleRequestError(const FString& ErrorMessage)
 ## Using the Subsystem in Blueprints
 
 The Alibaba AI Subsystem can also be easily used in Blueprints. Here's how to set it up and use it:
-
+![](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/ll1.png)
 ### Accessing the Subsystem
 
 1. In your Blueprint, use the "Get Game Instance" node.
@@ -193,6 +193,12 @@ Here's a simple example of how your Blueprint might look:
 2. Use a separate function for sending requests to keep your Blueprint organized.
 3. Consider using a Switch node on the "Is Complete" boolean in the stream response to handle partial and complete responses differently.
 4. Use the sequence number in streaming responses to ensure proper ordering of responses if needed.
+
+流式输出（Stream Output）
+![](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/ll2.png)
+
+非流式输出（non-streaming output）
+![](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/ll3.png)
 
 ## Conclusion
 
