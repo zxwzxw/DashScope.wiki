@@ -1,4 +1,71 @@
-以下是将上述信息整理成Markdown格式的版本：
+# 兼容OpenAI的百炼服务配置指南
+
+## BASE_URL
+
+BASE_URL是模型服务的网络访问点或地址，用于访问服务提供的功能或数据。
+
+### OpenAI SDK或兼容SDK调用
+
+使用以下BASE_URL：
+
+```
+https://dashscope.aliyuncs.com/compatible-mode/v1
+```
+
+### HTTP请求调用
+
+使用以下完整访问endpoint：
+
+```
+POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions
+```
+
+## 获取API-KEY
+
+需要开通百炼模型服务并获得API-KEY。详情请参考：获取API-KEY。
+
+## 支持的模型列表
+
+当前OpenAI兼容接口支持以下通义千问系列模型：
+
+### 通义千问
+
+- qwen-long
+- qwen-turbo
+- qwen-plus
+- qwen-max
+- qwen-max-0428
+- qwen-max-0403
+- qwen-max-0107
+- qwen-max-longcontext
+
+### 通义千问VL系列
+
+- qwen-vl-plus
+- qwen-vl-max
+
+### 通义千问开源系列
+
+- qwen2-57b-a14b-instruct
+- qwen2-72b-instruct
+- qwen2-7b-instruct
+- qwen2-1.5b-instruct
+- qwen2-0.5b-instruct
+- qwen1.5-110b-chat
+- qwen1.5-72b-chat
+- qwen1.5-32b-chat
+- qwen1.5-14b-chat
+- qwen1.5-7b-chat
+- qwen1.5-1.8b-chat
+- qwen1.5-0.5b-chat
+- codeqwen1.5-7b-chat
+- qwen-72b-chat
+- qwen-14b-chat
+- qwen-7b-chat
+- qwen-1.8b-longcontext-chat
+- qwen-1.8b-chat
+
+这个Markdown格式的文档提供了清晰的结构，方便用户快速了解如何配置和使用兼容OpenAI的百炼服务，包括BASE_URL的设置、API-KEY的获取，以及支持的模型列表。
 
 # 百炼服务HTTP接口调用指南
 
