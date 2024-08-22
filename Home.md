@@ -16,7 +16,8 @@ The Alibaba AI Subsystem is a powerful tool for integrating Alibaba's AI capabil
 
 [OpenAI Chat接口兼容](https://help.aliyun.com/zh/dashscope/developer-reference/compatibility-of-openai-with-dashscope?spm=a2c4g.11186623.0.0.2c423116G6hlsY#341800c1f8h93)
 
-![](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/DashScope.png)
+![DashScope Overview](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/DashScope.png)
+
 ## Setup
 
 1. Include the necessary header in your project:
@@ -114,11 +115,14 @@ void YourClass::HandleRequestError(const FString& ErrorMessage)
 2. Handle both successful responses and errors in your code.
 3. Be mindful of the rate limits when sending requests.
 4. Use streaming responses for real-time interactions and non-streaming for shorter, complete responses.
+5. Ensure proper error handling and logging for debugging purposes.
 
 ## Using the Subsystem in Blueprints
 
 The Alibaba AI Subsystem can also be easily used in Blueprints. Here's how to set it up and use it:
-![](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/ll1.png)
+
+![Blueprint Setup](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/ll1.png)
+
 ### Accessing the Subsystem
 
 1. In your Blueprint, use the "Get Game Instance" node.
@@ -170,25 +174,13 @@ Here's what each event provides:
 - On Request Error:
   - Error Message (String)
 
-### Example Blueprint Setup
+### Example Blueprint Setups
 
-Here's a simple example of how your Blueprint might look:
+#### Streaming Output
+![Streaming Output Setup](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/ll2.png)
 
-1. In the BeginPlay event:
-   - Get the Alibaba Subsystem
-   - Set up configuration (if needed)
-   - Bind to events
-
-2. Create a custom function to send a request:
-   - Get the Alibaba Subsystem
-   - Call Send Request with your parameters
-
-3. Create custom events for handling responses:
-   - One for stream response
-   - One for request complete
-   - One for request error
-
-4. In these custom events, implement your logic for handling the AI responses or errors.
+#### Non-Streaming Output
+![Non-Streaming Output Setup](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/ll3.png)
 
 ### Best Practices for Blueprints
 
@@ -196,13 +188,8 @@ Here's a simple example of how your Blueprint might look:
 2. Use a separate function for sending requests to keep your Blueprint organized.
 3. Consider using a Switch node on the "Is Complete" boolean in the stream response to handle partial and complete responses differently.
 4. Use the sequence number in streaming responses to ensure proper ordering of responses if needed.
-
-流式输出（Stream Output）
-![](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/ll2.png)
-
-非流式输出（non-streaming output）
-![](https://github.com/zxwzxw/DashScope/blob/2dc633040e430b70d7ed8c4bf13376433017b3ef/ll3.png)
+5. Implement proper error handling in your Blueprints to manage potential issues gracefully.
 
 ## Conclusion
 
-Whether you prefer C++ or Blueprints, the Alibaba AI Subsystem provides a flexible and powerful way to integrate AI capabilities into your Unreal Engine project. By following this guide, you should be able to set up, configure, and use the subsystem effectively in your game or application.
+The Alibaba AI Subsystem provides a flexible and powerful way to integrate AI capabilities into your Unreal Engine project, whether you prefer C++ or Blueprints. By following this guide, you should be able to set up, configure, and use the subsystem effectively in your game or application. Remember to handle responses and errors appropriately, and always consider performance implications when making API calls.
